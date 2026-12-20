@@ -40,6 +40,7 @@ CHECKPOINT_DIR = Path(main_config.CHECKPOINT_DIR)
 
 KNN_DIR = MAIN_ROOT / "hasil_knn_simclr"
 FINETUNE_DIR = MAIN_ROOT / "hasil_finetune_simclr"
+FINETUNE_RUNS_DIR = Path(main_config.FINETUNE_RUNS_DIR)
 TENSORBOARD_DIR = CHECKPOINT_DIR / "tensorboard_logs"
 
 # ============================================================
@@ -58,10 +59,11 @@ WARMUP = main_config.WARMUP
 OUT_41 = OUTPUT_ROOT / "4_1_preprocessing"
 OUT_42 = OUTPUT_ROOT / "4_2_ssl"
 OUT_43 = OUTPUT_ROOT / "4_3_knn"
+OUT_44 = OUTPUT_ROOT / "4_4_finetune_curve"
 OUT_45 = OUTPUT_ROOT / "4_5_comparison"
 OUT_46 = OUTPUT_ROOT / "4_6_gradcam"
 
-for folder in [BAB4_ROOT, OUTPUT_ROOT, OUT_41, OUT_42, OUT_43, OUT_45, OUT_46]:
+for folder in [BAB4_ROOT, OUTPUT_ROOT, OUT_41, OUT_42, OUT_43, OUT_44, OUT_45, OUT_46]:
     folder.mkdir(parents=True, exist_ok=True)
 
 # ============================================================

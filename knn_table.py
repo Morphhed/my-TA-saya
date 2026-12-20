@@ -5,7 +5,7 @@ from config import KNN_DIR, OUT_43
 
 PATTERNS = {
     "Best CV Balanced Accuracy": r"Best CV Balanced Accuracy\s*:\s*([0-9.]+)",
-    "Accuracy": r"Accuracy\s*:\s*([0-9.]+)",
+    "Accuracy": r"(?m)^Accuracy[ \t]*:[ \t]*([0-9]+(?:\.[0-9]+)?)",
     "Precision": r"Precision \(Weighted\)\s*:\s*([0-9.]+)",
     "Recall": r"Recall \(Weighted\)\s*:\s*([0-9.]+)",
     "F1-Score": r"F1-Score \(Weighted\)\s*:\s*([0-9.]+)",
