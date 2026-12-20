@@ -7,6 +7,7 @@ EXTERNAL_DRIVE = r"E:\batch 8\SSL CERVIX V2\malhari + anno"
 RAW_DATA_DIR = os.path.join(EXTERNAL_DRIVE, 'train')
 PATCH_DATA_DIR = os.path.join(EXTERNAL_DRIVE, 'dataset_patches_simclr')
 CHECKPOINT_DIR = os.path.join(EXTERNAL_DRIVE, 'checkpoints_simclr')
+FINETUNE_RUNS_DIR = os.path.join(EXTERNAL_DRIVE, "hasil_finetune_simclr", "curve_runs")
 
 # parameter untuk augmentasi dan training
 PATCH_SIZE = 256
